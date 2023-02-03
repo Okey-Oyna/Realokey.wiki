@@ -1,6 +1,6 @@
 # Metin2 Pvp Serverler, Server Tanıtımı – zafer2.com
 
-2003 yılında ortaya çıkmış ve günümüzde birçok Metin2 pvp serverinin ortaya çıkmasına kadar yaşanmış olayların ana merkezinde yer alan Metin2, günümüzde de hala aktif oyuncu kitlesine sahiptir. Fakat Metin2 den çok daha fazla oyuncuya sahip olan [metin2 pvp serverler](https://wslikserverler.net) mevcuttur. Peki nedir bu Metin2? Neden ana oyun yerine özel serverler bu kadar fazla ilgi görüyor? Yapılan hatalar neler? Oyunu ne şekilde oynarsak daha iyi deneyim yaşarız? Bu sorular ve bunlara benzer soruların cevaplarını yazımız içerisinde kısaca cevaplayacağız.
+2003 yılında ortaya çıkmış ve günümüzde birçok Metin2 pvp serverinin ortaya çıkmasına kadar yaşanmış olayların ana merkezinde yer alan Metin2, günümüzde de hala aktif oyuncu kitlesine sahiptir. Fakat Metin2 den çok daha fazla oyuncuya sahip olan [metin2 pvp serverler](http://www.zafer2.com) mevcuttur. Peki nedir bu Metin2? Neden ana oyun yerine özel serverler bu kadar fazla ilgi görüyor? Yapılan hatalar neler? Oyunu ne şekilde oynarsak daha iyi deneyim yaşarız? Bu sorular ve bunlara benzer soruların cevaplarını yazımız içerisinde kısaca cevaplayacağız.
 Metin2 Nedir?
 
 Günümüzde online oyunların yaygınlaştığı ve online kategorisine girmeyen oyunların arka planda kaldığı düşünülürse, seneler 2003 yılını gösterirken çıkmış olan bir online oyun çok daha fazla ilgi göreceği şu anda rahatça tahmin edilebilir. Hele bu oyun konu olarak da anlamlı ise tutmama ihtimali yok denilecek kadar az olmaktadır. Metin2 pvp kısmı ve online oluşu ile gerekli olan tüm kriterlere sahip bir şekilde piyasa çıktı. Ana tema canlıları keserek kasılma, item geliştirme ve oyunda bulunan diğer kişiler ile savaşmaydı. Pvp Metin2 için vazgeçilemez bir ayrıntı olarak kendini gösteriyor ve oyuncular da bu yönde hareket ediyordu.
@@ -18,7 +18,7 @@ Metin2 wslik serverler oldukça fazla ilgi görmeye başlaması ile oyuncuların
 Bu serverler sayesinde oyuncuların tek bir hesaba bağlı kalması veya uzun süre 1 tek çar için emek vermesi gerekmemektedir.
 Oyuncuların Metin2 içerisinde görmüş oldukları eksikler, bu serverler sayesinde düzeltilebilmektedir.
 
-[https://www.zafer2.com](metin2 pvp) tutkunları için bir hayli avantajlı olan bu serverler, 2023 yılında da aktif olarak sunucular içerisinde yer almaya devam etmektedir. Yazılım kısmından anlayan kişilerin, oyun dosyasının üzerinde yapacakları yazılımsal değişiklikler ve kendilerine ait bir sunucuya sahip olmaları ile serveri aktif hale getirme imkanları bulunmaktadır. Günümüzde bu tarz serverlerin sayısı bir hayli fazla olsa da oyuna ilgisi olan ve pvp serverlerinde yenilikler arayan kişilerin dikkat etmesi gereken en önemli konu, serverin güvenilir ve bilindik olmasıdır. Bu sayede oyuncunun yaşamış olduğu deneyim üst düzeyde olacaktır. Uzun süreli devam eden ve kaliteli sunucuya sahip olan **Metin2 pvp serverler** ile şu özellikler sizi bekliyor olacaktır:
+metin2 pvp tutkunları için bir hayli avantajlı olan bu serverler, 2023 yılında da aktif olarak sunucular içerisinde yer almaya devam etmektedir. Yazılım kısmından anlayan kişilerin, oyun dosyasının üzerinde yapacakları yazılımsal değişiklikler ve kendilerine ait bir sunucuya sahip olmaları ile serveri aktif hale getirme imkanları bulunmaktadır. Günümüzde bu tarz serverlerin sayısı bir hayli fazla olsa da oyuna ilgisi olan ve pvp serverlerinde yenilikler arayan kişilerin dikkat etmesi gereken en önemli konu, serverin güvenilir ve bilindik olmasıdır. Bu sayede oyuncunun yaşamış olduğu deneyim üst düzeyde olacaktır. Uzun süreli devam eden ve kaliteli sunucuya sahip olan **Metin2 pvp serverler** ile şu özellikler sizi bekliyor olacaktır:
 
 Oyun içerisinde hile kullanımı engellenmekte ve hile kullandığı tespit edilen kullanıcılar sunucudan derhal uzaklaştırılmaktadır. Daha sonrasında yapılan güncellemeler ile kullanılan hilenin tekrarlanması engellenmektedir.
 Güvenilir bir pvp sunucusu bulmak için aranan özellikler arasında, sunucunun açılış tarihi yer almaktadır. Henüz daha yeni açılmamış, uzun süredir Metin2 oyuncularını ağırlayan bir server ile kaliteli bir oyun deneyimi yaşamanız mümkün olacaktır.
@@ -32,7 +32,7 @@ Metin2 Pvp Server Kurulumu
 
 2023 yılında pvp serverlerindeki oyuncu sayısının toplamı, Metin2’nin kendi oyuncusundan çok daha fazladır. Fakat bu serverlerin kurulumu o kadar da kolay değildir. Bu süreçte sunucu optimizasyonu bakımından kaliteli işlere imza atan firmalar ile çalışmak, server kurulumu yapan kişinin ileride sıkıntı yaşamasına engel olacaktır. Daha sonra geriye kalan kısım ise oyuncuların yaşayacak oldukları deneyim ile files türünü seçmesine kalacaktır. Pvp serverleri için kurulum sırasında seçilebilecek files türleri ise şu şekildedir:
 
-[https://www.emekserverler.net](Eemek server),
+Eemek server
 Zor server,
 Wslik server,
 Kolay server,
