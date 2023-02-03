@@ -1,4 +1,4 @@
-Metin2 Pvp Serverler, Server Tanıtımı – zafer2.com
+# Metin2 Pvp Serverler, Server Tanıtımı – zafer2.com
 
 2003 yılında ortaya çıkmış ve günümüzde birçok Metin2 pvp serverinin ortaya çıkmasına kadar yaşanmış olayların ana merkezinde yer alan Metin2, günümüzde de hala aktif oyuncu kitlesine sahiptir. Fakat Metin2 den çok daha fazla oyuncuya sahip olan [metin2 pvp serverler](https://wslikserverler.net) mevcuttur. Peki nedir bu Metin2? Neden ana oyun yerine özel serverler bu kadar fazla ilgi görüyor? Yapılan hatalar neler? Oyunu ne şekilde oynarsak daha iyi deneyim yaşarız? Bu sorular ve bunlara benzer soruların cevaplarını yazımız içerisinde kısaca cevaplayacağız.
 Metin2 Nedir?
