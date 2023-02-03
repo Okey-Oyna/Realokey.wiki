@@ -11,12 +11,12 @@ Metin2 Pvp Serverler
 
 Metin2 uzun süre piyasaya hakim olmuş ve birçok dilde çevrisinin olması ile 2005 yılından itibaren dünya geneline yayılmış olmasının ardından yayınlanan oyun dosyaları, oyuncuların kendi özel kurallarını koymuş oldukları serverlere sahip olmalarını sağlamıştır. Bu serverler sayesinde oyuncular:
 
-    Metin2 de yer alan zorlukların tam tersi olarak, Metin2 serverlar ile oyuncunun sahip olmuş olduğu karakter çok daha hızlı gelişebilmekte ve [metin2 pvp serverler](https://editsizserverler.org) ile kullanıcılar daha fazla online savaş yapabilmektedir.
-    Metin2 pvp serverlar sayesinde oyuncular tam olarak istemiş oldukları oyun deneyimini yaşama fırsatı bulmaktadırlar. Bunun için sadece Metin2 dosyalarının üstüne istenilen özelliklerin eklenmesi yeterli olmaktadır.
-    Oyuncular gelişim için birçok canlı ile mücadele etmek yerine, neredeyse savaşa hazır karakterlere sahip olmakta ve online olarak savaşın içerisinde yer alabilmektedir.
-    Metin2 wslik serverler oldukça fazla ilgi görmeye başlaması ile oyuncuların emek server, ws server, zor server ve kolay server gibi birçok farklı server içerisinde kendi isteğine göre yer alması sağlanmıştır.
-    Bu serverler sayesinde oyuncuların tek bir hesaba bağlı kalması veya uzun süre 1 tek çar için emek vermesi gerekmemektedir.
-    Oyuncuların Metin2 içerisinde görmüş oldukları eksikler, bu serverler sayesinde düzeltilebilmektedir.
+Metin2 de yer alan zorlukların tam tersi olarak, Metin2 serverlar ile oyuncunun sahip olmuş olduğu karakter çok daha hızlı gelişebilmekte ve [metin2 pvp serverler](https://editsizserverler.org) ile kullanıcılar daha fazla online savaş yapabilmektedir.
+Metin2 pvp serverlar sayesinde oyuncular tam olarak istemiş oldukları oyun deneyimini yaşama fırsatı bulmaktadırlar. Bunun için sadece Metin2 dosyalarının üstüne istenilen özelliklerin eklenmesi yeterli olmaktadır.
+Oyuncular gelişim için birçok canlı ile mücadele etmek yerine, neredeyse savaşa hazır karakterlere sahip olmakta ve online olarak savaşın içerisinde yer alabilmektedir.
+Metin2 wslik serverler oldukça fazla ilgi görmeye başlaması ile oyuncuların emek server, ws server, zor server ve kolay server gibi birçok farklı server içerisinde kendi isteğine göre yer alması sağlanmıştır.
+Bu serverler sayesinde oyuncuların tek bir hesaba bağlı kalması veya uzun süre 1 tek çar için emek vermesi gerekmemektedir.
+Oyuncuların Metin2 içerisinde görmüş oldukları eksikler, bu serverler sayesinde düzeltilebilmektedir.
 
 [http://www.zafer2.com](metin2 pvp) tutkunları için bir hayli avantajlı olan bu serverler, 2023 yılında da aktif olarak sunucular içerisinde yer almaya devam etmektedir. Yazılım kısmından anlayan kişilerin, oyun dosyasının üzerinde yapacakları yazılımsal değişiklikler ve kendilerine ait bir sunucuya sahip olmaları ile serveri aktif hale getirme imkanları bulunmaktadır. Günümüzde bu tarz serverlerin sayısı bir hayli fazla olsa da oyuna ilgisi olan ve pvp serverlerinde yenilikler arayan kişilerin dikkat etmesi gereken en önemli konu, serverin güvenilir ve bilindik olmasıdır. Bu sayede oyuncunun yaşamış olduğu deneyim üst düzeyde olacaktır. Uzun süreli devam eden ve kaliteli sunucuya sahip olan **Metin2 pvp serverler** ile şu özellikler sizi bekliyor olacaktır:
 
